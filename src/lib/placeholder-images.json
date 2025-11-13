@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "exercise_1",
+      "description": "A person doing overhead arm circles.",
+      "imageUrl": "https://images.unsplash.com/photo-1644227661648-4c1953d77e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXJtJTIwY2lyY2xlc3xlbnwwfHx8fDE3NjI5NjgwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arm circles"
+    },
+    {
+      "id": "exercise_2",
+      "description": "A person doing overhead arm circles in the opposite direction.",
+      "imageUrl": "https://images.unsplash.com/photo-1648878053805-42ac95fca26c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcm0lMjBjaXJjbGVzfGVufDB8fHx8MTc2Mjk2ODAzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arm circles"
+    },
+    {
+      "id": "exercise_3",
+      "description": "A person doing a standing side bend.",
+      "imageUrl": "https://images.unsplash.com/photo-1528034771203-7c9d3582bf77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWRlJTIwYmVuZHxlbnwwfHx8fDE3NjMwMDI5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "side bend"
+    },
+    {
+      "id": "exercise_4",
+      "description": "A person in triangle pose on their left side.",
+      "imageUrl": "https://images.unsplash.com/photo-1593164842264-854604db2260?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx5b2dhJTIwcG9zZXxlbnwwfHx8fDE3NjI5NDY5MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "exercise_5",
+      "description": "A person in triangle pose on their right side.",
+      "imageUrl": "https://images.unsplash.com/photo-1562088287-bde35a1ea917?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx5b2dhJTIwcG9zZXxlbnwwfHx8fDE3NjI5NDY5MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "exercise_6",
+      "description": "A person stretching their left tricep.",
+      "imageUrl": "https://images.unsplash.com/photo-1733747660804-5a02541ba8dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmljZXBzJTIwc3RyZXRjaHxlbnwwfHx8fDE3NjMwMDI5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "triceps stretch"
+    },
+    {
+      "id": "exercise_7",
+      "description": "A person stretching their right tricep.",
+      "imageUrl": "https://images.unsplash.com/photo-1696885162554-ed85ab24be2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dHJpY2VwcyUyMHN0cmV0Y2h8ZW58MHx8fHwxNzYzMDAyOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "triceps stretch"
+    },
+    {
+      "id": "exercise_8",
+      "description": "A person doing a torso twist.",
+      "imageUrl": "https://images.unsplash.com/photo-1666085596762-4bcc0d3f3d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0b3JzbyUyMHR3aXN0fGVufDB8fHx8MTc2MzAwMjk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "torso twist"
+    },
+    {
+      "id": "exercise_9",
+      "description": "A person doing a chest stretch.",
+      "imageUrl": "https://images.unsplash.com/photo-1716996236807-a45afca9957a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGVzdCUyMHN0cmV0Y2h8ZW58MHx8fHwxNzYyOTQ5ODc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chest stretch"
+    },
+    {
+      "id": "exercise_10",
+      "description": "A person doing a lying twist to the left.",
+      "imageUrl": "https://images.unsplash.com/photo-1597174580201-fd43031fbad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGluZSUyMHR3aXN0fGVufDB8fHx8MTc2MzAwMjk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spine twist"
+    },
+    {
+      "id": "exercise_11",
+      "description": "A person doing a lying twist to the right.",
+      "imageUrl": "https://images.unsplash.com/photo-1631524903542-d69d47836cf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGluZSUyMHR3aXN0fGVufDB8fHx8MTc2MzAwMjk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spine twist"
+    },
+    {
+      "id": "exercise_12",
+      "description": "A person in cat-cow pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1662062935122-5727107b760e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXQlMjBjb3d8ZW58MHx8fHwxNzYzMDAyOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat cow"
+    },
+    {
+      "id": "exercise_13",
+      "description": "A person doing a cobra stretch.",
+      "imageUrl": "https://images.unsplash.com/photo-1758274525923-c012bbd8bfbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2JyYSUyMHBvc2V8ZW58MHx8fHwxNzYzMDAyOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cobra pose"
+    },
+    {
+      "id": "exercise_14",
+      "description": "A person in downward-facing dog pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1632167774594-e95821fd434f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkb3dud2FyZCUyMGRvZ3xlbnwwfHx8fDE3NjMwMDI5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "downward dog"
+    },
+    {
+      "id": "exercise_15",
+      "description": "A person in child's pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1616409114494-c12264850449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlsZHMlMjBwb3NlfGVufDB8fHx8MTc2MzAwMjk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "childs pose"
+    }
+  ]
 }

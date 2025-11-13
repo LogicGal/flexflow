@@ -1,0 +1,20 @@
+{
+  "restDuration": 10,
+  "exercises": [
+    { "id": 1, "name": "Overhead Arm Clockwise Circles", "duration": 30, "imageId": "exercise_1" },
+    { "id": 2, "name": "Overhead Arm Counterclockwise Circles", "duration": 30, "imageId": "exercise_2" },
+    { "id": 3, "name": "Standing Side Bend", "duration": 30, "imageId": "exercise_3" },
+    { "id": 4, "name": "Triangle Pose (Left)", "duration": 30, "imageId": "exercise_4" },
+    { "id": 5, "name": "Triangle Pose (Right)", "duration": 30, "imageId": "exercise_5" },
+    { "id": 6, "name": "Triceps Stretch (Left)", "duration": 20, "imageId": "exercise_6" },
+    { "id": 7, "name": "Triceps Stretch (Right)", "duration": 20, "imageId": "exercise_7" },
+    { "id": 8, "name": "Torso Twist", "duration": 30, "imageId": "exercise_8" },
+    { "id": 9, "name": "Chest Stretch", "duration": 30, "imageId": "exercise_9" },
+    { "id": 10, "name": "Lying Twist (Left)", "duration": 30, "imageId": "exercise_10" },
+    { "id": 11, "name": "Lying Twist (Right)", "duration": 30, "imageId": "exercise_11" },
+    { "id": 12, "name": "Cat Cow Pose", "duration": 45, "imageId": "exercise_12" },
+    { "id": 13, "name": "Cobra Stretch", "duration": 30, "imageId": "exercise_13" },
+    { "id": 14, "name": "Downward-Facing Dog", "duration": 30, "imageId": "exercise_14" },
+    { "id": 15, "name": "Child’s Pose", "duration": 45, "imageId": "exercise_15" }
+  ]
+}
